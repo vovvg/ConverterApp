@@ -1,2 +1,2 @@
 # ConverterApp
-App for converter value
+Приложение для конвертации валют.
